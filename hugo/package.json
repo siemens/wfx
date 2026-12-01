@@ -26,7 +26,7 @@
     "fraction.js": "^5.3.4",
     "fs-extra": "^11.4.0",
     "get-caller-file": "^2.0.5",
-    "glob-parent": "^6.0.0",
+    "glob-parent": "^7.0.0",
     "graceful-fs": "^4.2.11",
     "has-flag": "^5.0.0",
     "immutable": "^5.1.9",
@@ -56,7 +56,7 @@
     "sass-embedded-linux-x64": "^1.102.0",
     "slash": "^5.1.0",
     "source-map-js": "^1.2.1",
-    "string-width": "^8.0.0",
+    "string-width": "^9.0.0",
     "strip-ansi": "^7.0.0",
     "supports-color": "^11.0.0",
     "sync-child-process": "^1.0.2",
@@ -75,8 +75,8 @@
     "yargs-parser": "^22.0.0"
   },
   "devDependencies": {
-    "@docsy/theme": "0.18.0",
-    "sass-embedded": "1.107.0"
+    "@docsy/theme": "0.18.1",
+    "sass-embedded": "1.108.2"
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
