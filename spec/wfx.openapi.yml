@@ -1100,6 +1100,7 @@ components:
           format: date-time
           nullable: true
           readOnly: true
+          x-omitempty: true
         mtime:
           type: string
           description:
@@ -1108,6 +1109,7 @@ components:
           format: date-time
           nullable: true
           readOnly: true
+          x-omitempty: true
         history:
           type: array
           description: |
