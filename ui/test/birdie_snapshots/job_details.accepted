@@ -118,8 +118,7 @@ test_name: given_app_when_view_job_then_job_is_shown_test
         <button class="absolute bottom-3 right-2 bg-transparent text-gray-800 px-3 py-1 rounded text-xl transition cursor-pointer" title="Copy to clipboard">
           📋
         </button>
-        <pre class="text-left bg-gray-100 text-gray-800 rounded p-4 overflow-x-auto font-mono text-sm border border-gray-200">
-          <code class="block max-w-4xl max-h-[40rem] w-full p-2 bg-white border rounded font-mono text-sm overflow-auto" id="job-json"><span class="hljs-punctuation">{</span>
+        <pre class="text-left bg-gray-100 text-gray-800 rounded p-4 overflow-x-auto font-mono text-sm border border-gray-200"><code class="block max-w-4xl max-h-[40rem] w-full p-2 bg-white border rounded font-mono text-sm overflow-auto" id="job-json"><span class="hljs-punctuation">{</span>
   <span class="hljs-attr">&quot;id&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;1&quot;</span><span class="hljs-punctuation">,</span>
   <span class="hljs-attr">&quot;client_id&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;john_doe&quot;</span><span class="hljs-punctuation">,</span>
   <span class="hljs-attr">&quot;status&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
@@ -155,8 +154,7 @@ test_name: given_app_when_view_job_then_job_is_shown_test
   <span class="hljs-attr">&quot;stime&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;1970-01-01T00:00:00Z&quot;</span><span class="hljs-punctuation">,</span>
   <span class="hljs-attr">&quot;mtime&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;1970-01-01T00:00:00Z&quot;</span><span class="hljs-punctuation">,</span>
   <span class="hljs-attr">&quot;history&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-literal"><span class="hljs-keyword">null</span></span>
-<span class="hljs-punctuation">}</span></code>
-        </pre>
+<span class="hljs-punctuation">}</span></code></pre>
       </div>
     </div>
   </div>
