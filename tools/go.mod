@@ -63,7 +63,7 @@ require (
 	github.com/spf13/cobra v1.10.2 // indirect
 	github.com/spf13/pflag v1.0.10 // indirect
 	github.com/theory/jsonpath v0.12.3 // indirect
-	github.com/vektra/mockery/v3 v3.9.2 // indirect
+	github.com/vektra/mockery/v3 v3.10.0 // indirect
 	github.com/wjdp/htmltest v0.17.0 // indirect
 	github.com/xeipuuv/gojsonpointer v0.0.0-20190905194746-02993c407bfb // indirect
 	github.com/xeipuuv/gojsonreference v0.0.0-20180127040603-bd5ef7bd5415 // indirect
